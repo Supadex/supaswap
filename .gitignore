@@ -13,8 +13,6 @@ dist-ssr
 *.local
 
 ***REMOVED*** Editor directories and files
-.vscode/*
-!.vscode/extensions.json
 .idea
 .DS_Store
 *.suo
@@ -29,4 +27,8 @@ AGENTS.md
 PROGRESS.md
 .agents/
 .cursorrules
+
+
+
+
 
