@@ -27,3 +27,5 @@ AGENTS.md
 PROGRESS.md
 .agents/
 .cursorrules
+
+.env
