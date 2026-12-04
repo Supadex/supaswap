@@ -96,7 +96,7 @@ const AppContent: React.FC = () => {
         : activePage;
 
   return (
-    <div className="min-h-screen flex flex-col bg-[***REMOVED***F8F9FA] dark:bg-[***REMOVED***08090B] text-neutral-900 dark:text-white transition-colors duration-200 selection:bg-emerald-500/20 selection:text-emerald-500">
+    <div className="min-h-screen flex flex-col bg-[#F8F9FA] dark:bg-[#08090B] text-neutral-900 dark:text-white transition-colors duration-200 selection:bg-emerald-500/20 selection:text-emerald-500">
       <Navbar activePage={navbarPage} onPageChange={handlePageChange} />
 
       <main className="flex-1 flex flex-col">
@@ -149,7 +149,7 @@ const AppContent: React.FC = () => {
         </Suspense>
       </main>
 
-      <footer className="w-full border-t border-black/[0.06] dark:border-white/[0.08] py-6 px-4 sm:px-6 bg-white/50 dark:bg-[***REMOVED***08090B]/50 backdrop-blur-sm mt-auto">
+      <footer className="w-full border-t border-black/[0.06] dark:border-white/[0.08] py-6 px-4 sm:px-6 bg-white/50 dark:bg-[#08090B]/50 backdrop-blur-sm mt-auto">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500 dark:text-neutral-400">
           <div className="flex items-center gap-3">
             <span className="font-semibold text-neutral-900 dark:text-white">SupaDex</span>

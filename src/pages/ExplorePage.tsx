@@ -262,7 +262,7 @@ export const ExplorePage: React.FC = () => {
           <Table>
             <TableHeader>
               <TableRow>
-                <TableHead className="w-12 text-center">***REMOVED***</TableHead>
+                <TableHead className="w-12 text-center">#</TableHead>
                 <TableHead>Token</TableHead>
                 <TableHead className="text-right">Price</TableHead>
                 <TableHead className="text-right">1D</TableHead>
@@ -359,7 +359,7 @@ export const ExplorePage: React.FC = () => {
           <Table>
             <TableHeader>
               <TableRow>
-                <TableHead className="w-12 text-center">***REMOVED***</TableHead>
+                <TableHead className="w-12 text-center">#</TableHead>
                 <TableHead>Pool</TableHead>
                 <TableHead className="text-right">Curve</TableHead>
                 <TableHead className="text-right">Fee</TableHead>

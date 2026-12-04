@@ -16,9 +16,9 @@ export interface PositionNFTArtProps {
 }
 
 function accentForCurve(curveType: CurveType): string {
-  if (curveType === CurveType.BIN_AMM) return '***REMOVED***FBBF24';
-  if (curveType === CurveType.STABLE_AMM) return '***REMOVED***94A3B8';
-  return '***REMOVED***34D399';
+  if (curveType === CurveType.BIN_AMM) return '#FBBF24';
+  if (curveType === CurveType.STABLE_AMM) return '#94A3B8';
+  return '#34D399';
 }
 
 function curveLabel(curveType: CurveType): string {
@@ -111,17 +111,17 @@ export const PositionNFTArt: React.FC<PositionNFTArtProps> = ({
       viewBox="0 0 512 512"
       className={className}
       role="img"
-      aria-label={`SupaDex ${label} position ${symbol0}/${symbol1} ***REMOVED***${id}`}
+      aria-label={`SupaDex ${label} position ${symbol0}/${symbol1} #${id}`}
     >
       <defs>
         <radialGradient id={`${gid}-bg`} cx="38%" cy="28%" r="78%">
-          <stop offset="0%" stopColor="***REMOVED***16181D" />
-          <stop offset="55%" stopColor="***REMOVED***0C0D10" />
-          <stop offset="100%" stopColor="***REMOVED***08090B" />
+          <stop offset="0%" stopColor="#16181D" />
+          <stop offset="55%" stopColor="#0C0D10" />
+          <stop offset="100%" stopColor="#08090B" />
         </radialGradient>
         <linearGradient id={`${gid}-ring`} x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="***REMOVED***E8EAED" stopOpacity="0.92" />
-          <stop offset="100%" stopColor="***REMOVED***94A3B8" stopOpacity="0.35" />
+          <stop offset="0%" stopColor="#E8EAED" stopOpacity="0.92" />
+          <stop offset="100%" stopColor="#94A3B8" stopOpacity="0.35" />
         </linearGradient>
         <filter id={`${gid}-glow`}>
           <feGaussianBlur stdDeviation="2.2" result="b" />
@@ -132,7 +132,7 @@ export const PositionNFTArt: React.FC<PositionNFTArtProps> = ({
         </filter>
       </defs>
 
-      <rect width="512" height="512" fill={`url(***REMOVED***${gid}-bg)`} />
+      <rect width="512" height="512" fill={`url(#${gid}-bg)`} />
       <rect
         x="18"
         y="18"
@@ -155,7 +155,7 @@ export const PositionNFTArt: React.FC<PositionNFTArtProps> = ({
       />
 
       {stars.map((s, i) => (
-        <circle key={i} cx={s.x} cy={s.y} r={s.r} fill="***REMOVED***E2E8F0" fillOpacity={s.op} />
+        <circle key={i} cx={s.x} cy={s.y} r={s.r} fill="#E2E8F0" fillOpacity={s.op} />
       ))}
 
       <circle cx="256" cy="236" r="128" stroke="rgba(148,163,184,0.14)" strokeWidth="1.25" fill="none" />
@@ -165,11 +165,11 @@ export const PositionNFTArt: React.FC<PositionNFTArtProps> = ({
         cx="256"
         cy="236"
         r="128"
-        stroke={`url(***REMOVED***${gid}-ring)`}
+        stroke={`url(#${gid}-ring)`}
         strokeWidth="3.5"
         strokeLinecap="round"
         fill="none"
-        filter={`url(***REMOVED***${gid}-glow)`}
+        filter={`url(#${gid}-glow)`}
         strokeDasharray={`${dash} ${gap}`}
         transform={`rotate(${startDeg} 256 236)`}
       />
@@ -186,8 +186,8 @@ export const PositionNFTArt: React.FC<PositionNFTArtProps> = ({
         transform={`rotate(${startDeg} 256 236)`}
       />
 
-      <circle cx="256" cy="236" r="6" fill={accent} filter={`url(***REMOVED***${gid}-glow)`} />
-      <circle cx="256" cy="236" r="2.5" fill="***REMOVED***F8FAFC" />
+      <circle cx="256" cy="236" r="6" fill={accent} filter={`url(#${gid}-glow)`} />
+      <circle cx="256" cy="236" r="2.5" fill="#F8FAFC" />
 
       {curveType === CurveType.BIN_AMM ? (
         <g transform="translate(400 52)" stroke={accent} strokeWidth="1.4" fill="none" opacity="0.9">
@@ -211,7 +211,7 @@ export const PositionNFTArt: React.FC<PositionNFTArtProps> = ({
       <text
         x="44"
         y="64"
-        fill="***REMOVED***F8FAFC"
+        fill="#F8FAFC"
         fontFamily="ui-monospace, SFMono-Regular, Menlo, monospace"
         fontSize="15"
         fontWeight="700"
@@ -222,7 +222,7 @@ export const PositionNFTArt: React.FC<PositionNFTArtProps> = ({
       <text
         x="44"
         y="86"
-        fill="***REMOVED***64748B"
+        fill="#64748B"
         fontFamily="ui-monospace, SFMono-Regular, Menlo, monospace"
         fontSize="11"
         letterSpacing="1.5"
@@ -233,18 +233,18 @@ export const PositionNFTArt: React.FC<PositionNFTArtProps> = ({
         x="468"
         y="64"
         textAnchor="end"
-        fill="***REMOVED***94A3B8"
+        fill="#94A3B8"
         fontFamily="ui-monospace, SFMono-Regular, Menlo, monospace"
         fontSize="12"
       >
-        ***REMOVED***{id}
+        #{id}
       </text>
 
       <text
         x="256"
         y="400"
         textAnchor="middle"
-        fill="***REMOVED***F8FAFC"
+        fill="#F8FAFC"
         fontFamily="ui-sans-serif, system-ui, -apple-system, sans-serif"
         fontSize="28"
         fontWeight="700"
@@ -285,7 +285,7 @@ export const PositionNFTArt: React.FC<PositionNFTArtProps> = ({
         x="276"
         y="439"
         textAnchor="middle"
-        fill="***REMOVED***CBD5E1"
+        fill="#CBD5E1"
         fontFamily="ui-monospace, SFMono-Regular, Menlo, monospace"
         fontSize="11"
         fontWeight="600"
@@ -305,7 +305,7 @@ export const PositionNFTArt: React.FC<PositionNFTArtProps> = ({
         x="359"
         y="439"
         textAnchor="middle"
-        fill="***REMOVED***94A3B8"
+        fill="#94A3B8"
         fontFamily="ui-monospace, SFMono-Regular, Menlo, monospace"
         fontSize="10"
       >
@@ -316,7 +316,7 @@ export const PositionNFTArt: React.FC<PositionNFTArtProps> = ({
         x="256"
         y="472"
         textAnchor="middle"
-        fill="***REMOVED***475569"
+        fill="#475569"
         fontFamily="ui-monospace, SFMono-Regular, Menlo, monospace"
         fontSize="10"
       >

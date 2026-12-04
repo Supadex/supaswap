@@ -73,7 +73,7 @@ export const ToastProvider: React.FC<{ children: React.ReactNode }> = ({ childre
           <div
             key={t.id}
             className={cn(
-              'pointer-events-auto flex items-start gap-3 p-4 bg-white/95 dark:bg-[***REMOVED***14161B]/95 text-neutral-900 dark:text-white border rounded-2xl shadow-xl backdrop-blur-md transform transition-all duration-200 animate-in slide-in-from-bottom-5',
+              'pointer-events-auto flex items-start gap-3 p-4 bg-white/95 dark:bg-[#14161B]/95 text-neutral-900 dark:text-white border rounded-2xl shadow-xl backdrop-blur-md transform transition-all duration-200 animate-in slide-in-from-bottom-5',
               borders[t.type]
             )}
           >

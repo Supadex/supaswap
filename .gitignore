@@ -1,4 +1,4 @@
-***REMOVED*** Logs
+# Logs
 logs
 *.log
 npm-debug.log*
@@ -12,7 +12,7 @@ dist
 dist-ssr
 *.local
 
-***REMOVED*** Editor directories and files
+# Editor directories and files
 .idea
 .DS_Store
 *.suo
@@ -21,7 +21,7 @@ dist-ssr
 *.sln
 *.sw?
 
-***REMOVED*** Local AI and tracking files
+# Local AI and tracking files
 ROADMAP.md
 AGENTS.md
 PROGRESS.md

@@ -199,7 +199,7 @@ export const PositionDetailPage: React.FC<PositionDetailPageProps> = ({ tokenId,
       } else {
         info(
           'Collecting Fees',
-          `Collecting ${position.token0.symbol} & ${position.token1.symbol} fees for ***REMOVED***${position.tokenId.toString()}...`
+          `Collecting ${position.token0.symbol} & ${position.token1.symbol} fees for #${position.tokenId.toString()}...`
         );
       }
       const hash = await collectFees(position.tokenId);
@@ -218,7 +218,7 @@ export const PositionDetailPage: React.FC<PositionDetailPageProps> = ({ tokenId,
           `Sync pokes fee accrual — unvested fees (~${(antiJit.unvestedBps / 100).toFixed(0)}%) can be confiscated and redistributed to remaining LPs.`
         );
       } else {
-        info('Syncing Fees', `Updating unclaimed fees for ***REMOVED***${position.tokenId.toString()}...`);
+        info('Syncing Fees', `Updating unclaimed fees for #${position.tokenId.toString()}...`);
       }
       const hash = await syncFees(position.tokenId);
       success('Fees Synced', `Tx ${hash.slice(0, 10)}…`);
@@ -286,7 +286,7 @@ export const PositionDetailPage: React.FC<PositionDetailPageProps> = ({ tokenId,
             Position not found
           </h2>
           <p className="text-sm text-neutral-500">
-            NFT ***REMOVED***{tokenId.toString()} was not found on-chain for this wallet.
+            NFT #{tokenId.toString()} was not found on-chain for this wallet.
           </p>
         </Card>
       </div>
@@ -337,7 +337,7 @@ export const PositionDetailPage: React.FC<PositionDetailPageProps> = ({ tokenId,
                   {position.token0.symbol} / {position.token1.symbol}
                 </h1>
                 <span className="font-mono text-sm text-neutral-400">
-                  ***REMOVED***{position.tokenId.toString()}
+                  #{position.tokenId.toString()}
                 </span>
               </div>
               <div className="flex items-center gap-2 mt-1.5 flex-wrap">
@@ -447,7 +447,7 @@ export const PositionDetailPage: React.FC<PositionDetailPageProps> = ({ tokenId,
               </span>
               <span className="text-[10px] font-mono text-neutral-400">Obsidian Lattice</span>
             </div>
-            <div className="rounded-xl overflow-hidden bg-[***REMOVED***08090B] aspect-square border border-white/[0.06]">
+            <div className="rounded-xl overflow-hidden bg-[#08090B] aspect-square border border-white/[0.06]">
               <PositionNFTArt
                 tokenId={position.tokenId}
                 symbol0={position.token0.symbol}
@@ -651,7 +651,7 @@ export const PositionDetailPage: React.FC<PositionDetailPageProps> = ({ tokenId,
               label="Position NFT"
               address={addresses.positionManager}
               href={nftHref ?? getExplorerAddressUrl(addresses.positionManager, chainId)}
-              subtitle={`SupaPositionManager · ***REMOVED***${position.tokenId.toString()}`}
+              subtitle={`SupaPositionManager · #${position.tokenId.toString()}`}
               onCopy={handleCopy}
             />
             <ExplorerRow

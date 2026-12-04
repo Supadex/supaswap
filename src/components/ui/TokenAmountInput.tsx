@@ -49,7 +49,7 @@ export const TokenAmountInput: React.FC<TokenAmountInputProps> = ({
   return (
     <div
       className={cn(
-        'w-full bg-neutral-100 dark:bg-[***REMOVED***181A20] rounded-2xl p-4 border border-neutral-200 dark:border-white/[0.08] transition-all duration-150 focus-within:border-neutral-400 dark:focus-within:border-white/20',
+        'w-full bg-neutral-100 dark:bg-[#181A20] rounded-2xl p-4 border border-neutral-200 dark:border-white/[0.08] transition-all duration-150 focus-within:border-neutral-400 dark:focus-within:border-white/20',
         isVaultClaim && 'border-neutral-300 dark:border-white/[0.14]',
         className
       )}
@@ -147,7 +147,7 @@ export const TokenAmountInput: React.FC<TokenAmountInputProps> = ({
           disabled={disabled || !onSelectToken}
           className={cn(
             'flex items-center gap-2 shrink-0 px-3 py-1.5 rounded-full font-medium text-sm transition-all',
-            'bg-white dark:bg-[***REMOVED***111317] border border-neutral-200 dark:border-white/[0.1] hover:bg-neutral-50 dark:hover:bg-white/[0.06] text-neutral-900 dark:text-white shadow-sm cursor-pointer'
+            'bg-white dark:bg-[#111317] border border-neutral-200 dark:border-white/[0.1] hover:bg-neutral-50 dark:hover:bg-white/[0.06] text-neutral-900 dark:text-white shadow-sm cursor-pointer'
           )}
         >
           {tokenIcon ? (

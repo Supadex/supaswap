@@ -109,7 +109,7 @@ export const InteractiveLiquidityGraph: React.FC<InteractiveLiquidityGraphProps>
   const ratio1 = total > 0 ? (num1 / total) * 100 : 50;
 
   return (
-    <div className="flex flex-col h-full bg-white dark:bg-[***REMOVED***111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-sm space-y-6">
+    <div className="flex flex-col h-full bg-white dark:bg-[#111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-sm space-y-6">
       {/* Top Header of Visualizer */}
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2.5">
@@ -218,8 +218,8 @@ export const InteractiveLiquidityGraph: React.FC<InteractiveLiquidityGraphProps>
               <svg className="w-full h-full" viewBox="0 0 400 150" preserveAspectRatio="none">
                 <defs>
                   <linearGradient id="clammGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                    <stop offset="0%" stopColor="***REMOVED***22c55e" stopOpacity="0.35" />
-                    <stop offset="100%" stopColor="***REMOVED***22c55e" stopOpacity="0.02" />
+                    <stop offset="0%" stopColor="#22c55e" stopOpacity="0.35" />
+                    <stop offset="100%" stopColor="#22c55e" stopOpacity="0.02" />
                   </linearGradient>
                 </defs>
 
@@ -229,19 +229,19 @@ export const InteractiveLiquidityGraph: React.FC<InteractiveLiquidityGraphProps>
 
                 {/* Concentrated Depth Bell Curve */}
                 {isFullRange ? (
-                  <rect x="20" y="50" width="360" height="70" fill="url(***REMOVED***clammGrad)" rx="6" />
+                  <rect x="20" y="50" width="360" height="70" fill="url(#clammGrad)" rx="6" />
                 ) : (
                   <path
                     d="M 40 120 C 120 120, 160 30, 200 30 C 240 30, 280 120, 360 120 Z"
-                    fill="url(***REMOVED***clammGrad)"
-                    stroke="***REMOVED***22c55e"
+                    fill="url(#clammGrad)"
+                    stroke="#22c55e"
                     strokeWidth="2"
                   />
                 )}
 
                 {/* Current Price Vertical Cursor */}
                 <line x1="200" y1="10" x2="200" y2="135" stroke="currentColor" className="text-neutral-900 dark:text-white" strokeWidth="2" strokeDasharray="3 3" />
-                <circle cx="200" cy="30" r="4" fill="***REMOVED***22c55e" stroke="white" strokeWidth="2" />
+                <circle cx="200" cy="30" r="4" fill="#22c55e" stroke="white" strokeWidth="2" />
               </svg>
 
               {/* Float Tag for Spot */}

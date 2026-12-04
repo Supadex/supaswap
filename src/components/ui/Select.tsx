@@ -59,7 +59,7 @@ export const Select: React.FC<SelectProps> = ({
         disabled={disabled}
         onClick={() => setIsOpen(!isOpen)}
         className={cn(
-          'w-full flex items-center justify-between bg-neutral-100 dark:bg-[***REMOVED***181A20] text-neutral-900 dark:text-white text-sm rounded-xl px-3.5 py-2.5 border border-neutral-200 dark:border-white/[0.08] transition-all duration-150 outline-none hover:border-neutral-300 dark:hover:border-white/20 focus:border-neutral-400 dark:focus:border-white/30 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer',
+          'w-full flex items-center justify-between bg-neutral-100 dark:bg-[#181A20] text-neutral-900 dark:text-white text-sm rounded-xl px-3.5 py-2.5 border border-neutral-200 dark:border-white/[0.08] transition-all duration-150 outline-none hover:border-neutral-300 dark:hover:border-white/20 focus:border-neutral-400 dark:focus:border-white/30 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer',
           isOpen && 'border-neutral-400 dark:border-white/30 ring-1 ring-neutral-300 dark:ring-white/20',
           error && 'border-red-500/50'
         )}
@@ -81,7 +81,7 @@ export const Select: React.FC<SelectProps> = ({
 
       {/* Dropdown Options */}
       {isOpen && (
-        <div className="absolute left-0 right-0 top-full mt-1.5 z-50 bg-white dark:bg-[***REMOVED***14161B] border border-neutral-200 dark:border-white/[0.1] rounded-xl shadow-xl py-1 overflow-hidden animate-in fade-in zoom-in-95 duration-150 max-h-60 overflow-y-auto">
+        <div className="absolute left-0 right-0 top-full mt-1.5 z-50 bg-white dark:bg-[#14161B] border border-neutral-200 dark:border-white/[0.1] rounded-xl shadow-xl py-1 overflow-hidden animate-in fade-in zoom-in-95 duration-150 max-h-60 overflow-y-auto">
           {options.map((option) => {
             const isSelected = option.value === value;
             return (

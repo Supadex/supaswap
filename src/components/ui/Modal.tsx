@@ -58,7 +58,7 @@ export const Modal: React.FC<ModalProps> = ({
       {/* Modal Dialog */}
       <div
         className={cn(
-          'relative w-full bg-white dark:bg-[***REMOVED***111317] border border-neutral-200 dark:border-white/[0.08] shadow-2xl rounded-2xl overflow-hidden z-10 transition-all transform animate-in fade-in zoom-in-95 duration-200',
+          'relative w-full bg-white dark:bg-[#111317] border border-neutral-200 dark:border-white/[0.08] shadow-2xl rounded-2xl overflow-hidden z-10 transition-all transform animate-in fade-in zoom-in-95 duration-200',
           maxWidths[maxWidth]
         )}
       >

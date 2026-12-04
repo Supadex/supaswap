@@ -29,7 +29,7 @@ createAppKit({
   },
   themeMode: 'dark',
   themeVariables: {
-    '--w3m-accent': '***REMOVED***22c55e',
+    '--w3m-accent': '#22c55e',
     '--w3m-border-radius-master': '1.25px',
     '--w3m-font-family': 'Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
   },

@@ -763,7 +763,7 @@ export const NewPositionPage: React.FC<NewPositionPageProps> = ({
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         <div className="lg:col-span-7 space-y-6">
           {/* STEP 1 */}
-          <div className="bg-white dark:bg-[***REMOVED***111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-sm space-y-4">
+          <div className="bg-white dark:bg-[#111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-sm space-y-4">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <span className="w-5 h-5 rounded-full bg-neutral-900 text-white dark:bg-white dark:text-black text-[11px] font-bold flex items-center justify-center font-mono">
@@ -845,7 +845,7 @@ export const NewPositionPage: React.FC<NewPositionPageProps> = ({
           </div>
 
           {/* STEP 2 */}
-          <div className="bg-white dark:bg-[***REMOVED***111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-sm space-y-4">
+          <div className="bg-white dark:bg-[#111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-sm space-y-4">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <span className="w-5 h-5 rounded-full bg-neutral-900 text-white dark:bg-white dark:text-black text-[11px] font-bold flex items-center justify-center font-mono">
@@ -958,7 +958,7 @@ export const NewPositionPage: React.FC<NewPositionPageProps> = ({
           </div>
 
           {/* STEP 3 */}
-          <div className="bg-white dark:bg-[***REMOVED***111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-sm space-y-4">
+          <div className="bg-white dark:bg-[#111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-sm space-y-4">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <span className="w-5 h-5 rounded-full bg-neutral-900 text-white dark:bg-white dark:text-black text-[11px] font-bold flex items-center justify-center font-mono">
@@ -1047,7 +1047,7 @@ export const NewPositionPage: React.FC<NewPositionPageProps> = ({
 
           {/* STEP 4 — Starting price (Uniswap-style) when creating a new pool */}
           {poolExists === false && (
-            <div className="bg-white dark:bg-[***REMOVED***111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-sm space-y-4">
+            <div className="bg-white dark:bg-[#111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-sm space-y-4">
               <div className="flex items-center justify-between gap-3">
                 <div className="flex items-center gap-2">
                   <span className="w-5 h-5 rounded-full bg-neutral-900 text-white dark:bg-white dark:text-black text-[11px] font-bold flex items-center justify-center font-mono">
@@ -1099,7 +1099,7 @@ export const NewPositionPage: React.FC<NewPositionPageProps> = ({
                         : startingPriceUi;
                       setStartPriceDraft(formatCompactPrice(display, 8));
                     }}
-                    className="flex-1 min-w-0 bg-white dark:bg-[***REMOVED***181A20] text-neutral-900 dark:text-white text-lg font-mono font-semibold rounded-xl px-3.5 py-3 outline-none border border-neutral-200 dark:border-white/[0.08] focus:border-neutral-400 dark:focus:border-white/30"
+                    className="flex-1 min-w-0 bg-white dark:bg-[#181A20] text-neutral-900 dark:text-white text-lg font-mono font-semibold rounded-xl px-3.5 py-3 outline-none border border-neutral-200 dark:border-white/[0.08] focus:border-neutral-400 dark:focus:border-white/30"
                     placeholder="0.0"
                   />
                   <div className="shrink-0 px-3 py-3 rounded-xl bg-neutral-100 dark:bg-white/[0.06] border border-neutral-200 dark:border-white/[0.08] text-sm font-bold text-neutral-900 dark:text-white">
@@ -1135,7 +1135,7 @@ export const NewPositionPage: React.FC<NewPositionPageProps> = ({
           )}
 
           {poolExists === true && (
-            <div className="bg-white dark:bg-[***REMOVED***111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl px-5 py-3.5 shadow-sm flex items-center justify-between gap-3">
+            <div className="bg-white dark:bg-[#111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl px-5 py-3.5 shadow-sm flex items-center justify-between gap-3">
               <div className="flex items-center gap-2 text-xs text-neutral-600 dark:text-neutral-300">
                 <Info className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
                 <span>
@@ -1153,7 +1153,7 @@ export const NewPositionPage: React.FC<NewPositionPageProps> = ({
           )}
 
           {/* STEP 5 — Deposit amounts */}
-          <div className="bg-white dark:bg-[***REMOVED***111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-sm space-y-4">
+          <div className="bg-white dark:bg-[#111317] border border-neutral-200/80 dark:border-white/[0.08] rounded-3xl p-6 shadow-sm space-y-4">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <span className="w-5 h-5 rounded-full bg-neutral-900 text-white dark:bg-white dark:text-black text-[11px] font-bold flex items-center justify-center font-mono">

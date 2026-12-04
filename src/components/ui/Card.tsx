@@ -9,13 +9,13 @@ export const Card = React.forwardRef<HTMLDivElement, CardProps>(
   ({ className, variant = 'surface', ...props }, ref) => {
     const variants = {
       surface:
-        'bg-white dark:bg-[***REMOVED***111317] border border-black/[0.08] dark:border-white/[0.08] shadow-sm',
+        'bg-white dark:bg-[#111317] border border-black/[0.08] dark:border-white/[0.08] shadow-sm',
       elevated:
-        'bg-[***REMOVED***F8F9FA] dark:bg-[***REMOVED***181A20] border border-black/[0.1] dark:border-white/[0.1] shadow-md',
+        'bg-[#F8F9FA] dark:bg-[#181A20] border border-black/[0.1] dark:border-white/[0.1] shadow-md',
       glass:
         'bg-white/70 dark:bg-white/[0.03] backdrop-blur-xl border border-black/[0.06] dark:border-white/[0.08]',
       interactive:
-        'bg-white dark:bg-[***REMOVED***111317] border border-black/[0.08] dark:border-white/[0.08] hover:border-black/20 dark:hover:border-white/20 transition-all duration-200 cursor-pointer',
+        'bg-white dark:bg-[#111317] border border-black/[0.08] dark:border-white/[0.08] hover:border-black/20 dark:hover:border-white/20 transition-all duration-200 cursor-pointer',
     };
 
     return (
