@@ -406,7 +406,7 @@ export const SwapPage: React.FC = () => {
           <button
             type="button"
             onClick={handleSwapTokens}
-            className="w-9 h-9 rounded-xl bg-white dark:bg-[***REMOVED***15171C] border border-neutral-200 dark:border-white/[0.08] shadow-md flex items-center justify-center text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white hover:scale-105 active:scale-95 transition-all duration-200 cursor-pointer"
+            className="w-9 h-9 rounded-xl bg-white dark:bg-[#15171C] border border-neutral-200 dark:border-white/[0.08] shadow-md flex items-center justify-center text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white hover:scale-105 active:scale-95 transition-all duration-200 cursor-pointer"
             aria-label="Invert Tokens"
           >
             <ArrowDownUp

@@ -39,7 +39,7 @@ function formatVolTvl(ratio: number): string {
 function PoolsTableSkeleton({ rows = 5 }: { rows?: number }) {
   const headers = ['Pool Pair', 'Curve Engine', 'Fee Tier', 'TVL', '24h Volume', 'Vol/TVL', 'Pool APR'];
   return (
-    <div className="rounded-2xl border border-neutral-200/80 dark:border-white/[0.08] bg-white dark:bg-[***REMOVED***111317] overflow-hidden shadow-xs">
+    <div className="rounded-2xl border border-neutral-200/80 dark:border-white/[0.08] bg-white dark:bg-[#111317] overflow-hidden shadow-xs">
       <Table>
         <TableHeader>
           <TableRow className="border-b border-neutral-200/80 dark:border-white/[0.06] bg-neutral-50/50 dark:bg-white/[0.02]">
@@ -154,7 +154,7 @@ export const PoolsPage: React.FC<PoolsPageProps> = ({
       </div>
 
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-        <div className="p-4.5 rounded-2xl bg-white dark:bg-[***REMOVED***111317] border border-neutral-200/80 dark:border-white/[0.06] shadow-xs">
+        <div className="p-4.5 rounded-2xl bg-white dark:bg-[#111317] border border-neutral-200/80 dark:border-white/[0.06] shadow-xs">
           <div className="flex items-center justify-between mb-2">
             <span className="text-xs font-medium text-neutral-500 dark:text-neutral-400">
               Total Value Locked
@@ -180,7 +180,7 @@ export const PoolsPage: React.FC<PoolsPageProps> = ({
           )}
         </div>
 
-        <div className="p-4.5 rounded-2xl bg-white dark:bg-[***REMOVED***111317] border border-neutral-200/80 dark:border-white/[0.06] shadow-xs">
+        <div className="p-4.5 rounded-2xl bg-white dark:bg-[#111317] border border-neutral-200/80 dark:border-white/[0.06] shadow-xs">
           <div className="flex items-center justify-between mb-2">
             <span className="text-xs font-medium text-neutral-500 dark:text-neutral-400">
               24h Total Volume
@@ -206,7 +206,7 @@ export const PoolsPage: React.FC<PoolsPageProps> = ({
           )}
         </div>
 
-        <div className="p-4.5 rounded-2xl bg-white dark:bg-[***REMOVED***111317] border border-neutral-200/80 dark:border-white/[0.06] shadow-xs">
+        <div className="p-4.5 rounded-2xl bg-white dark:bg-[#111317] border border-neutral-200/80 dark:border-white/[0.06] shadow-xs">
           <div className="flex items-center justify-between mb-2">
             <span className="text-xs font-medium text-neutral-500 dark:text-neutral-400">
               24h Protocol Fees
@@ -232,7 +232,7 @@ export const PoolsPage: React.FC<PoolsPageProps> = ({
           )}
         </div>
 
-        <div className="p-4.5 rounded-2xl bg-white dark:bg-[***REMOVED***111317] border border-neutral-200/80 dark:border-white/[0.06] shadow-xs">
+        <div className="p-4.5 rounded-2xl bg-white dark:bg-[#111317] border border-neutral-200/80 dark:border-white/[0.06] shadow-xs">
           <div className="flex items-center justify-between mb-2">
             <span className="text-xs font-medium text-neutral-500 dark:text-neutral-400">
               Dynamic LVR Shield
@@ -302,7 +302,7 @@ export const PoolsPage: React.FC<PoolsPageProps> = ({
           </Button>
         </Card>
       ) : (
-        <div className="rounded-2xl border border-neutral-200/80 dark:border-white/[0.08] bg-white dark:bg-[***REMOVED***111317] overflow-hidden shadow-xs">
+        <div className="rounded-2xl border border-neutral-200/80 dark:border-white/[0.08] bg-white dark:bg-[#111317] overflow-hidden shadow-xs">
           <Table>
             <TableHeader>
               <TableRow className="border-b border-neutral-200/80 dark:border-white/[0.06] bg-neutral-50/50 dark:bg-white/[0.02]">

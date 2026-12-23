@@ -269,7 +269,7 @@ export const PositionsPage: React.FC<PositionsPageProps> = ({
           <Input
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Search by pair, token symbol, or NFT ***REMOVED***ID..."
+            placeholder="Search by pair, token symbol, or NFT #ID..."
             className="pl-9.5 h-10 rounded-xl"
           />
         </div>
@@ -393,7 +393,7 @@ export const PositionsPage: React.FC<PositionsPageProps> = ({
             ))}
           </div>
         ) : (
-          <div className="rounded-2xl border border-neutral-200/80 dark:border-white/[0.08] bg-white dark:bg-[***REMOVED***111317] overflow-hidden shadow-xs">
+          <div className="rounded-2xl border border-neutral-200/80 dark:border-white/[0.08] bg-white dark:bg-[#111317] overflow-hidden shadow-xs">
             <Table>
               <TableHeader>
                 <TableRow className="border-b border-neutral-200/80 dark:border-white/[0.06] bg-neutral-50/50 dark:bg-white/[0.02]">
@@ -473,8 +473,8 @@ export const PositionsPage: React.FC<PositionsPageProps> = ({
             >
               <div>
                 {/* NFT + meta header — NFT stays Obsidian; meta panel is theme-aware */}
-                <div className="mb-4 rounded-xl overflow-hidden border border-neutral-300 dark:border-white/[0.08] flex items-stretch bg-white dark:bg-[***REMOVED***08090B]">
-                  <div className="w-[92px] h-[92px] shrink-0 bg-[***REMOVED***08090B] border-r border-neutral-200 dark:border-white/[0.06]">
+                <div className="mb-4 rounded-xl overflow-hidden border border-neutral-300 dark:border-white/[0.08] flex items-stretch bg-white dark:bg-[#08090B]">
+                  <div className="w-[92px] h-[92px] shrink-0 bg-[#08090B] border-r border-neutral-200 dark:border-white/[0.06]">
                     <PositionNFTArt
                       tokenId={pos.tokenId}
                       symbol0={pos.token0.symbol}
@@ -494,7 +494,7 @@ export const PositionsPage: React.FC<PositionsPageProps> = ({
                         {pos.pair}
                       </span>
                       <span className="font-mono text-xs text-neutral-500 dark:text-neutral-400 shrink-0">
-                        ***REMOVED***{pos.tokenId.toString()}
+                        #{pos.tokenId.toString()}
                       </span>
                     </div>
                     <div className="text-[11px] text-neutral-600 dark:text-neutral-400 mt-0.5">
@@ -625,7 +625,7 @@ export const PositionsPage: React.FC<PositionsPageProps> = ({
                         </div>
                         <div>
                           <div className="font-semibold text-neutral-900 dark:text-white text-xs">
-                            {pos.pair} <span className="font-mono text-neutral-400 font-normal">***REMOVED***{pos.tokenId.toString()}</span>
+                            {pos.pair} <span className="font-mono text-neutral-400 font-normal">#{pos.tokenId.toString()}</span>
                           </div>
                           <div className="text-[10px] text-neutral-400">Fee Tier: {pos.feeTier}</div>
                         </div>

@@ -45,7 +45,7 @@ export const Dropdown: React.FC<DropdownProps> = ({
       {isOpen && (
         <div
           className={cn(
-            'absolute top-full mt-2 z-50 min-w-[180px] bg-white dark:bg-[***REMOVED***14161B] border border-neutral-200 dark:border-white/[0.1] rounded-xl shadow-2xl p-1.5 animate-in fade-in zoom-in-95 duration-150',
+            'absolute top-full mt-2 z-50 min-w-[180px] bg-white dark:bg-[#14161B] border border-neutral-200 dark:border-white/[0.1] rounded-xl shadow-2xl p-1.5 animate-in fade-in zoom-in-95 duration-150',
             align === 'right' ? 'right-0' : 'left-0'
           )}
         >

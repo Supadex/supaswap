@@ -61,9 +61,9 @@ export function formatPositionPriceRange(
   if (curveType === CurveType.BIN_AMM) {
     const binId = int24ToBinId(tickLower);
     return {
-      minPrice: `Bin ***REMOVED***${binId}`,
-      maxPrice: `Bin ***REMOVED***${binId}`,
-      currentPrice: `Active bin ***REMOVED***${binId}`,
+      minPrice: `Bin #${binId}`,
+      maxPrice: `Bin #${binId}`,
+      currentPrice: `Active bin #${binId}`,
     };
   }
 

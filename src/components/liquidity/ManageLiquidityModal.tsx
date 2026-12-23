@@ -155,7 +155,7 @@ export const ManageLiquidityModal: React.FC<ManageLiquidityModalProps> = ({
     try {
       info(
         "Adding Liquidity",
-        `Increasing liquidity for position ***REMOVED***${position.tokenId.toString()}...`,
+        `Increasing liquidity for position #${position.tokenId.toString()}...`,
       );
 
       const amount0Wei = parseUnits(amount0 || "0", position.token0.decimals);
@@ -221,7 +221,7 @@ export const ManageLiquidityModal: React.FC<ManageLiquidityModalProps> = ({
       }
       info(
         "Removing Liquidity",
-        `Withdrawing ${removePercent}% of liquidity from position ***REMOVED***${position.tokenId.toString()}...`,
+        `Withdrawing ${removePercent}% of liquidity from position #${position.tokenId.toString()}...`,
       );
 
       const hash = await decreaseLiquidity({
@@ -252,7 +252,7 @@ export const ManageLiquidityModal: React.FC<ManageLiquidityModalProps> = ({
               {position.pair}
             </span>
             <Badge variant="default" size="sm" className="font-mono">
-              ***REMOVED***{position.tokenId.toString()}
+              #{position.tokenId.toString()}
             </Badge>
           </div>
 
@@ -295,7 +295,7 @@ export const ManageLiquidityModal: React.FC<ManageLiquidityModalProps> = ({
               <div className="p-3 rounded-xl bg-amber-500/10 border border-amber-500/25 text-[11px] text-amber-700 dark:text-amber-400 leading-relaxed">
                 This position is out of range. Extra liquidity here still
                 won&apos;t serve swaps until the price re-enters the range — use
-                your Full Range position (***REMOVED***4) or mint a new in-range position
+                your Full Range position (#4) or mint a new in-range position
                 instead.
               </div>
             )}

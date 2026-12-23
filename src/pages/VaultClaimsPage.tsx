@@ -337,7 +337,7 @@ export const VaultClaimsPage: React.FC = () => {
           </Button>
         </Card>
       ) : isLoading ? (
-        <div className="rounded-2xl border border-neutral-200/80 dark:border-white/[0.08] bg-white dark:bg-[***REMOVED***111317] overflow-hidden">
+        <div className="rounded-2xl border border-neutral-200/80 dark:border-white/[0.08] bg-white dark:bg-[#111317] overflow-hidden">
           <Table>
             <TableHeader>
               <TableRow className="border-b border-neutral-200/80 dark:border-white/[0.06]">
@@ -399,7 +399,7 @@ export const VaultClaimsPage: React.FC = () => {
           )}
         </Card>
       ) : (
-        <div className="rounded-2xl border border-neutral-200/80 dark:border-white/[0.08] bg-white dark:bg-[***REMOVED***111317] overflow-hidden shadow-xs">
+        <div className="rounded-2xl border border-neutral-200/80 dark:border-white/[0.08] bg-white dark:bg-[#111317] overflow-hidden shadow-xs">
           <Table>
             <TableHeader>
               <TableRow className="border-b border-neutral-200/80 dark:border-white/[0.06] bg-neutral-50/50 dark:bg-white/[0.02]">

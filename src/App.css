@@ -56,7 +56,7 @@
   }
 }
 
-***REMOVED***center {
+#center {
   display: flex;
   flex-direction: column;
   gap: 25px;
@@ -70,7 +70,7 @@
   }
 }
 
-***REMOVED***next-steps {
+#next-steps {
   display: flex;
   border-top: 1px solid var(--border);
   text-align: left;
@@ -95,7 +95,7 @@
   }
 }
 
-***REMOVED***docs {
+#docs {
   border-right: 1px solid var(--border);
 
   @media (max-width: 1024px) {
@@ -104,7 +104,7 @@
   }
 }
 
-***REMOVED***next-steps ul {
+#next-steps ul {
   list-style: none;
   padding: 0;
   display: flex;
@@ -153,7 +153,7 @@
   }
 }
 
-***REMOVED***spacer {
+#spacer {
   height: 88px;
   border-top: 1px solid var(--border);
   @media (max-width: 1024px) {

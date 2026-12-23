@@ -77,7 +77,7 @@ export const PositionDetailModal: React.FC<PositionDetailModalProps> = ({
       const hash = await collectFees(position.tokenId);
       success(
         'Compound Successful',
-        `Fees reinvested into position ***REMOVED***${position.tokenId.toString()} (Tx: ${hash.slice(0, 10)}...)`
+        `Fees reinvested into position #${position.tokenId.toString()} (Tx: ${hash.slice(0, 10)}...)`
       );
     } catch (err: unknown) {
       error(
@@ -100,12 +100,12 @@ export const PositionDetailModal: React.FC<PositionDetailModalProps> = ({
     try {
       info(
         'Burning Position NFT',
-        `Burning NFT token ***REMOVED***${position.tokenId.toString()}...`
+        `Burning NFT token #${position.tokenId.toString()}...`
       );
       const hash = await burnPosition(position.tokenId);
       success(
         'Position Burned',
-        `NFT token ***REMOVED***${position.tokenId.toString()} burned successfully (Tx: ${hash.slice(0, 10)}...)`
+        `NFT token #${position.tokenId.toString()} burned successfully (Tx: ${hash.slice(0, 10)}...)`
       );
       onClose();
     } catch (err: unknown) {
@@ -143,7 +143,7 @@ export const PositionDetailModal: React.FC<PositionDetailModalProps> = ({
                   {position.pair}
                 </h2>
                 <span className="font-mono text-xs px-2 py-0.5 rounded-md bg-neutral-100 dark:bg-white/[0.06] text-neutral-500 dark:text-neutral-400">
-                  ***REMOVED***{position.tokenId.toString()}
+                  #{position.tokenId.toString()}
                 </span>
               </div>
               <div className="flex items-center gap-2 mt-1 text-xs text-neutral-500">
